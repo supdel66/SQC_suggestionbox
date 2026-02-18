@@ -251,6 +251,23 @@ export default function Home() {
           </div>
         </div>
       </main>
+
+      {/* Floating Action Button with Logo */}
+      <div className="fixed bottom-8 right-8 z-40">
+        <button
+          onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+          className="w-16 h-16 bg-gradient-to-br from-blue-600 to-blue-800 rounded-full shadow-lg hover:shadow-xl hover:scale-110 transition-all duration-300 flex items-center justify-center overflow-hidden group"
+          title="Scroll to top"
+        >
+          <Image
+            src="/banner.svg"
+            alt="SQC Logo"
+            width={50}
+            height={50}
+            className="w-12 h-12 object-contain"
+          />
+        </button>
+      </div>
     </div>
   );
 }

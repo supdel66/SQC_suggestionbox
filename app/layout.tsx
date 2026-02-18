@@ -15,6 +15,9 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "SQC Suggestion Box - Khwopa College of Engineering",
   description: "Anonymous Suggestion Box for Student Quality Circle, Khwopa College of Engineering",
+  icons: {
+    icon: "/banner.svg",
+  },
 };
 
 export default function RootLayout({
